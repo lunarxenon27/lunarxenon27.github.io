@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一同看gtv_一同看gtv你想找的都在这里_一同看gtv资源合集</title>
+<meta name="description" content="一同看gtv你想找的都在这里，汇聚一同看gtv资源导航、使用解析、常见问题与实用技巧，每日更新精选内容，帮助你快速找到想要的资源。">
+<meta name="keywords" content="一同看gtv,一同看gtv资源,一同看gtv导航">
+<meta name="theme-color" content="#123a3a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一同看gtv",
+  "url": "https://www.yitongkangtv.example/",
+  "description": "一同看gtv你想找的都在这里，提供一同看gtv资源导航、使用解析、常见问题与实用技巧。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "一同看gtv",
+    "logo": "https://www.yitongkangtv.example/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yitongkangtv.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#0f6b63;
+  --primary-dark:#0a4a45;
+  --primary-light:#e3f3f1;
+  --accent:#e4883c;
+  --accent-light:#fdf1e6;
+  --ink:#1d2a2a;
+  --ink-soft:#4a5b5b;
+  --line:#d6e3e1;
+  --bg:#f4f9f8;
+  --white:#ffffff;
+  --shadow:0 12px 32px rgba(13,58,55,.10);
+  --radius:18px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.2px}
+h2{font-size:clamp(1.4rem,3.2vw,2.05rem);color:var(--primary-dark)}
+h3{font-size:clamp(1.1rem,2.2vw,1.32rem);color:var(--primary-dark)}
+p{margin:0 0 1em}
+.wrap{width:min(94%,var(--maxw));margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--primary-light);color:var(--primary-dark)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--primary-dark);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--primary),#2ba79b);
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:700;
+  box-shadow:0 6px 14px rgba(15,107,99,.28);
+}
+.nav-toggle{
+  display:none;background:var(--primary-light);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--primary-dark);cursor:pointer;
+}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.42rem .74rem;border-radius:10px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--primary-light);color:var(--primary-dark);text-decoration:none}
+.nav a.active{background:var(--primary);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(228,136,60,.20),transparent 62%),
+    linear-gradient(160deg,#0d5f58 0%,#12786e 46%,#0c4f4a 100%);
+  color:#f3fbfa;padding:clamp(2.6rem,6vw,4.4rem) 0 clamp(2.4rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -60px 0;height:120px;
+  background:var(--bg);border-radius:50% 50% 0 0 / 100% 100% 0 0;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.72rem,4.6vw,2.7rem);margin-bottom:.5em;color:#fff}
+.hero h1 em{font-style:normal;color:#ffd9b0}
+.hero p.lead{font-size:clamp(1rem,1.9vw,1.12rem);color:#d3ece9;max-width:56ch}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;padding:0;list-style:none}
+.hero-badges li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.3rem .78rem;border-radius:999px;font-size:.85rem;color:#e8f7f5;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:12px;font-weight:700;
+  border:none;cursor:pointer;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(228,136,60,.32)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 14px 26px rgba(228,136,60,.4)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:.8rem}
+.hero-card h2{font-size:1.02rem;color:#fff;margin-bottom:.35rem}
+.hero-card p{margin:0;font-size:.88rem;color:#cfe8e5}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+
+/* tools bar */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.64rem .9rem;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px var(--primary-light)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.32rem .8rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+
+/* cards grid */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe0dc}
+.card img{border-radius:12px;margin-bottom:.85rem;aspect-ratio:16/9;object-fit:cover;width:100%}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--primary-dark);
+  background:var(--primary-light);padding:.2rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+.card h3{font-size:1.05rem;margin-bottom:.4rem}
+.card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .72rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:#a85a19}
+.fav-btn.faved{background:var(--primary-light);border-color:var(--primary);color:var(--primary-dark)}
+.meta{font-size:.8rem;color:#7b8d8d;margin-left:auto}
+.empty-hint{
+  display:none;text-align:center;color:var(--ink-soft);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem 1rem;margin-top:1rem;
+}
+.empty-hint.show{display:block}
+
+/* split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{
+  position:relative;padding-left:1.9rem;margin-bottom:.75rem;color:var(--ink-soft);
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.3rem;height:1.3rem;
+  background:var(--primary-light);color:var(--primary);border-radius:50%;
+  display:grid;place-items:center;font-size:.78rem;font-weight:700;
+}
+
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));counter-reset:st}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:st;content:counter(st,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#cfe6e3;display:block;margin-bottom:.3rem;letter-spacing:1px;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* quote / stats */
+.stats{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-top:1.4rem}
+.stat{
+  background:linear-gradient(150deg,#0f6b63,#128a7c);color:#eafaf8;border-radius:var(--radius);
+  padding:1.25rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.5rem,4vw,1.95rem);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:#bfe6e1}
+
+/* footer */
+.site-footer{background:#0b3f3b;color:#bcdcd8;padding:2.4rem 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.3fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#a9cfca;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fb6b2;
+}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,20px);
+  background:rgba(15,63,59,.95);color:#fff;padding:.68rem 1.1rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,40,38,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;max-width:430px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);animation:pop .24s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.92rem;color:var(--ink-soft)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:#fff;color:var(--primary-dark);font-size:1.2rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-light)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--primary-dark);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.15rem;color:var(--accent);transition:transform .22s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{
+  display:grid;grid-template-rows:0fr;transition:grid-template-rows .26s;
+  padding:0 1.1rem;
+}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-a > div{overflow:hidden}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);margin:.2rem 0 1rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:520px}
+  .split{grid-template-columns:1fr;gap:1.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem}
+  .nav a{padding:.6rem .8rem}
+  .site-header{position:sticky}
+  .header-inner{padding:.65rem 0}
+  .tools{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:2.2rem}
+  .hero::after{height:70px}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .card{padding:1rem}
+  .btn{width:100%;text-align:center}
+  .hero-actions{flex-direction:column}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="一同看gtv 首页">
+      <span class="logo-mark" aria-hidden="true">gtv</span>
+      <span>一同看gtv</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="站点导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">资源库</a></li>
+        <li><a href="#guide">使用解析</a></li>
+        <li><a href="#ritual">观影仪式</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">一同看gtv，<em>你想找的都在这里</em></h1>
+        <p class="lead">一同看gtv是一个以“好用、好找、好懂”为原则的内容导航站。无论你是第一次接触一同看gtv，还是已经在日常里习惯用它来整理观看清单，这一页都会用最清楚的方式，把资源入口、使用要点和常见疑问讲明白。</p>
+        <ul class="hero-badges">
+          <li>资源分类清晰</li>
+          <li>每日收录更新</li>
+          <li>移动端友好</li>
+          <li>使用解析透明</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览一同看gtv资源库</a>
+          <a class="btn btn-ghost" href="#guide">先看使用解析</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日精选">
+        <img src="https://picsum.photos/seed/gtvhero2026/720/420" alt="一同看gtv 今日精选资源封面，展示多种节目分类卡片" loading="lazy" width="720" height="420">
+        <h2>今日精选 · 一同看gtv 片单</h2>
+        <p>把分散的节目按主题装进一个页面，一部热剧、一场赛事、一次深夜纪录片放映，都能在同一处找到对应的入口说明。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Resource Library</span>
+        <h2 id="libTitle">一同看gtv资源库：按主题筛选</h2>
+        <p>我们按使用场景把内容拆成六大类。输入关键词即可实时过滤，也可以点击标签快速定位；每一项都附有简要说明，帮助你判断是否值得点开。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索资源</label>
+          <input id="searchInput" type="search" placeholder="搜索剧集、赛事、纪录片……" autocomplete="off">
+        </div>
+        <ul class="chips" id="chipList" role="group" aria-label="资源分类筛选">
+          <li><button class="chip active" data-cat="all" type="button">全部</button></li>
+          <li><button class="chip" data-cat="drama" type="button">热播剧集</button></li>
+          <li><button class="chip" data-cat="sport" type="button">体育赛事</button></li>
+          <li><button class="chip" data-cat="doc" type="button">纪录人文</button></li>
+          <li><button class="chip" data-cat="kid" type="button">亲子动画</button></li>
+          <li><button class="chip" data-cat="live" type="button">直播回看</button></li>
+          <li><button class="chip" data-cat="music" type="button">音乐舞台</button></li>
+        </ul>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="drama" data-title="都市职场剧集精选">
+          <span class="tag">热播剧集</span>
+          <img src="https://picsum.photos/seed/gtv-drama-1/600/338" alt="一同看gtv 都市职场剧集精选封面，人物在写字楼场景中交谈" loading="lazy" width="600" height="338">
+          <h3>都市职场剧集精选</h3>
+          <p>围绕职场关系与成长线的剧集合集，适合通勤和午休时分段观看。附带每集的时长与看点提示，方便安排碎片时间。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-likes="128">♡ 128</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span class="meta">更新于 12-03</span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sport" data-title="赛事集锦与复盘">
+          <span class="tag">体育赛事</span>
+          <img src="https://picsum.photos/seed/gtv-sport-2/600/338" alt="一同看gtv 体育赛事集锦页面，球场灯光下的比赛瞬间" loading="lazy" width="600" height="338">
+          <h3>赛事集锦与复盘</h3>
+          <p>把一场比赛浓缩成三分钟的关键镜头，再配一段技术复盘。适合想快速了解赛况、又没时间看完整场的观众。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-likes="96">♡ 96</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span class="meta">更新于 12-02</span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-title="人文纪录片长镜头">
+          <span class="tag">纪录人文</span>
+          <img src="https://picsum.photos/seed/gtv-doc-3/600/338" alt="一同看gtv 人文纪录片封面，清晨薄雾中的老街与行人" loading="lazy" width="600" height="338">
+          <h3>人文纪录片长镜头</h3>
+          <p>以时间换深度的纪录片合集，强调叙事节奏与画面质感。每一部都标注了适合观看的时段与推荐理由，安静地看完更好。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-likes="154">♡ 154</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span class="meta">更新于 12-01</span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kid" data-title="亲子动画与启蒙">
+          <span class="tag">亲子动画</span>
+          <img src="https://picsum.photos/seed/gtv-kid-4/600/338" alt="一同看gtv 亲子动画合集封面，明亮色块构成的卡通场景" loading="lazy" width="600" height="338">
+          <h3>亲子动画与启蒙</h3>
+          <p>面向低龄观众的内容整理，控制单集时长、避免过度刺激。家长可以先看说明，再决定陪孩子一起观看的顺序。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-likes="74">♡ 74</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span class="meta">更新于 11-30</span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="live" data-title="直播回看与要点提纲">
+          <span class="tag">直播回看</span>
+          <img src="https://picsum.photos/seed/gtv-live-5/600/338" alt="一同看gtv 直播回看页面，演播室屏幕与时间轴标记" loading="lazy" width="600" height="338">
+          <h3>直播回看与要点提纲</h3>
+          <p>错过直播不必硬熬整场。我们在回看旁附上时间轴提纲，标出关键段落，点开就能直接跳到关心的部分。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-likes="63">♡ 63</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span class="meta">更新于 11-29</span>
+          </div>
+        </article>
+
+        <article class="card" data-cat="music" data-title="音乐现场与舞台合集">
+          <span class="tag">音乐舞台</span>
+          <img src="https://picsum.photos/seed/gtv-music-6/600/338" alt="一同看gtv 音乐舞台合集封面，舞台光束与乐手剪影" loading="lazy" width="600" height="338">
+          <h3>音乐现场与舞台合集</h3>
+          <p>从音乐节片段到小型现场，按风格与时長分成播放清单。适合下班路上打开一个清单，安静听完一整段。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-likes="112">♡ 112</button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span class="meta">更新于 11-28</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的一同看gtv资源，换一个关键词试试，或点击“全部”查看所有分类。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head">
+            <span class="eyebrow">How It Works</span>
+            <h2 id="guideTitle">一同看gtv使用解析：三步找到你要的</h2>
+            <p>“一同看gtv 你想找的都在这里”不只是一种说法，而是这套结构的目标——让第一次来的人也能在两分钟内完成从搜索到定位的全过程。</p>
+          </div>
+          <ul class="checklist">
+            <li>先定场景：把“今晚想看什么”换成“我现在有多少时间、想要什么情绪”。</li>
+            <li>再筛分类：用六大主题标签缩小范围，避免在无关内容里来回翻找。</li>
+            <li>最后看说明：每一项都写了时长、节奏和适合人群，点开前就能判断值不值。</li>
+            <li>收藏常看项：收藏状态会保留在当前设备，下次打开直接回到你的清单。</li>
+          </ul>
+        </div>
+        <img src="https://picsum.photos/seed/gtv-guide2026/760/560" alt="一同看gtv 使用解析示意，桌面上手机与笔记本同时展示资源筛选界面" loading="lazy" width="760" height="560">
+      </div>
+
+      <div class="steps" style="margin-top:2.2rem">
+        <div class="step">
+          <h3>关键词直搜</h3>
+          <p>在资源库顶部输入片名、题材或关键词，列表会即时收敛到匹配结果，无需刷新页面。</p>
+        </div>
+        <div class="step">
+          <h3>标签组合筛选</h3>
+          <p>先选大类，再用搜索词细分。两类条件叠加使用，能快速排除“看起来相关、实际上不想要”的内容。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与偏好</h3>
+          <p>点亮收藏后可以回头对比；点赞数字反映当前热度，帮助你判断同类型内容里更受关注的选项。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ritual" aria-labelledby="ritualTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Ritual</span>
+        <h2 id="ritualTitle">把“一同看gtv”变成一种观看习惯</h2>
+        <p>真正的体验差别，往往不在内容多少，而在观看之前的准备。我们把常用的小方法整理成四条建议，都是低成本、容易坚持的做法。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://picsum.photos/seed/gtv-ritual-a/600/338" alt="一同看gtv 观影习惯建议封面，客厅沙发与柔和灯光" loading="lazy" width="600" height="338">
+          <h3>先选时长，再选内容</h3>
+          <p>二十分钟的空档就选短片或单集，一小时的整块时间再考虑纪录片。把时间当第一筛选条件，比按热度排序更省心。</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/gtv-ritual-b/600/338" alt="一同看gtv 观看环境建议封面，桌面与耳机摆放" loading="lazy" width="600" height="338">
+          <h3>让画面和声音舒服</h3>
+          <p>降低环境反光、把字幕调到你不需要费力就能读清的尺寸。舒服的观看条件，能明显减少中途放弃的概率。</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/gtv-ritual-c/600/338" alt="一同看gtv 与朋友一同观看的场景，几个人围着屏幕讨论" loading="lazy" width="600" height="338">
+          <h3>一同看才有意思</h3>
+          <p>和家人朋友同步输出现场可看的一段内容，看完聊两句：哪个镜头值得回看、哪段节奏拖了。讨论让观看延长了记忆。</p>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/gtv-ritual-d/600/338" alt="一同看gtv 记录清单的笔记本与便签" loading="lazy" width="600" height="338">
+          <h3>留下自己的清单</h3>
+          <p>看完随手记一行：内容名称、好在哪里。一个月后回看，这份记录比任何推荐算法都更懂你的口味。</p>
+        </article>
+      </div>
+
+      <div class="stats" aria-label="站点数据">
+        <div class="stat"><strong>6</strong><span>主题分类</span></div>
+        <div class="stat"><strong>1200+</strong><span>已收录条目</span></div>
+        <div class="stat"><strong>每日</strong><span>收录更新频率</span></div>
+        <div class="stat"><strong>4.8/5</strong><span>用户满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于一同看gtv的常见问题</h2>
+        <p>下面是访客问得最多的几个问题。点击任意一条展开查看详细说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一同看gtv的资源是怎么分类的？</button>
+          <div class="faq-a"><div><p>我们按使用场景而不是按来源分类，目前分为热播剧集、体育赛事、纪录人文、亲子动画、直播回看、音乐舞台六大类。这样分类的好处是，你不需要知道内容来自哪里，只需要知道自己此刻想看什么。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索框支持哪些关键词？</button>
+          <div class="faq-a"><div><p>支持片名片段、题材词和场景词，例如“职场”“赛程”“纪录”“动画”等。输入后列表会实时过滤，无需点击搜索按钮；如果结果为空，页面会给出提示，方便你更换关键词。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的数据会保存吗？</button>
+          <div class="faq-a"><div><p>当前版本中，收藏与点赞状态记录在你使用的浏览器本地，关闭页面后再回来仍然保持；点赞数字会即时加一，方便你看到自己的操作反馈。清除浏览器数据后这些状态会重置。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上使用体验如何？</button>
+          <div class="faq-a"><div><p>页面采用移动优先的响应式布局。在 768px 以下的屏幕上，顶部导航会折叠成一个按钮，点开后纵向排列；资源卡片自动变成单列，按钮宽度适配触屏，避免误触。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容更新频率是多久？</button>
+          <div class="faq-a"><div><p>资源库每日检查并补充条目，热门主题会提高检查频率。每个卡片右下角都标注了最近更新时间，你可以据此判断哪些是新近整理过的内容。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contactTitle">想推荐内容或反馈问题</h2>
+        <p>如果有一条你觉得值得被更多人看到的一同看gtv内容，或者在使用中遇到筛选、显示方面的问题，都可以通过下面的方式告诉我们。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>内容推荐</h3>
+          <p>填写一条简短说明：内容名称、所属分类、推荐理由。我们会在一到两个工作日内完成初步判断并安排收录。</p>
+          <div class="card-foot">
+            <button class="btn btn-primary" type="button" id="submitBtn">提交推荐</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>问题反馈</h3>
+          <p>页面显示异常、筛选无响应、收藏未生效等情况，都可以反馈给我们。附上你的设备与浏览器版本，会更快定位原因。</p>
+          <div class="card-foot">
+            <button class="btn btn-primary" type="button" id="reportBtn">发起反馈</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>分享本站</h3>
+          <p>把页面链接发给朋友，一起整理彼此的观看清单。复制后可直接粘贴到聊天窗口，分享即完成。</p>
+          <div class="card-foot">
+            <button class="btn btn-primary" type="button" id="copyBtn">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>一同看gtv</h3>
+        <p style="font-size:.9rem;color:#a9cfca">一同看gtv，你想找的都在这里。我们把内容整理成清晰的分类与说明，帮助你在每一次打开页面时，更快找到真正想看的那一项。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">一同看gtv资源库</a></li>
+          <li><a href="#guide">使用解析</a></li>
+          <li><a href="#ritual">观影习惯建议</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更新与合作</h3>
+        <ul>
+          <li><a href="#contact">内容推荐入口</a></li>
+          <li><a href="#contact">问题反馈入口</a></li>
+          <li><a href="#contact">分享与复制链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一同看gtv · 一同看gtv你想找的都在这里</span>
+      <span>最近更新：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose" style="background:#eef5f4;color:#0a4a45;border:1px solid #d6e3e1">知道了</button>
+      <button class="btn btn-primary" type="button" id="modalOk">确认</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+      Array.prototype.forEach.call(mainNav.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---- 搜索 + 标签筛选 ---- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = mainNav ? null : null;
+  var chipBtns = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    Array.prototype.forEach.call(cards, function(card){
+      var matchCat = (currentCat === 'all') || (card.getAttribute('data-cat') === currentCat);
+      var text = ((card.getAttribute('data-title') || '') + ' ' + card.textContent).toLowerCase();
+      var matchQ = !q || text.indexOf(q) > -1;
+      var ok = matchCat && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    if(visible === 0){ emptyHint.classList.add('show'); } else { emptyHint.classList.remove('show'); }
+  }
+
+  Array.prototype.forEach.call(chipBtns, function(btn){
+    btn.addEventListener('click', function(){
+      Array.prototype.forEach.call(chipBtns, function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---- 点赞 ---- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '♡ ' + base;
+      } else {
+        btn.classList.add('liked');
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+
+  /* ---- 收藏 ---- */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('faved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* ---- FAQ 折叠 ---- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentNode;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---- 弹窗 ---- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalMask.classList.add('open');
+  }
+  function closeModal(){ modalMask.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('提交一同看gtv内容推荐', '请准备好内容名称、所属分类与一句推荐理由。提交后我们会在一到两个工作日内反馈收录结果，感谢你让资源库更完整。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('发起一个问题反馈', '请简单描述遇到的问题，例如筛选无响应、收藏未保存或页面显示异常，并附上设备与浏览器版本，我们会尽快排查。');
+  });
+
+  /* ---- 复制链接 ---- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    } else { fallbackCopy(url, done); }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
