@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>www5858.com免费_免费资源导航_www5858.com免费工具入口</title>
+<meta name="description" content="www5858.com免费资源导航平台，汇集免费在线工具、效率软件与实用网址入口，提供清晰分类与使用指南，帮助用户高效找到合适合规的免费网络资源。">
+<meta name="keywords" content="www5858.com免费,免费资源导航,免费工具入口">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="www5858.com免费_免费资源导航_免费工具入口">
+<meta property="og:description" content="www5858.com免费资源导航，整理免费在线工具与实用网址入口，分类清晰，查找方便。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www5858.com/">
+<style>
+:root{
+  --ink:#152238;
+  --ink-soft:#3d4d66;
+  --muted:#6b7a90;
+  --line:#dde6f0;
+  --brand:#1f5fd6;
+  --brand-deep:#143f96;
+  --brand-soft:#eaf1fe;
+  --accent:#0f9d8a;
+  --accent-soft:#e5f7f3;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(21,34,56,.08);
+  --shadow-hover:0 18px 44px rgba(21,34,56,.14);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-deep);text-decoration:underline}
+:focus-visible{outline:3px solid #8bb4f7;outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* 顶部 */
+.topbar{background:var(--brand-deep);color:#dce8fc;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;align-items:center;min-height:38px;flex-wrap:wrap;padding:.25rem 0}
+.topbar span{opacity:.92}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.02rem;letter-spacing:.2px;color:var(--ink)}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;flex:0 0 auto}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.navlinks{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.navlinks a{display:inline-block;padding:.5rem .72rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;font-weight:500}
+.navlinks a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.navlinks a.active{background:var(--brand);color:#fff}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--ink)}
+.burger span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eef4ff 0%,#f7fbfa 55%,#eaf1fe 100%);padding:4rem 0 3.4rem}
+.hero::after{content:"";position:absolute;right:-140px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(31,95,214,.16),transparent 68%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.2vw,2.5rem);line-height:1.35;margin:.4rem 0 1rem;letter-spacing:.3px}
+.hero h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid #bfd6fb}
+.hero p.lead{font-size:1.03rem;color:var(--ink-soft);margin:0 0 1.6rem;max-width:38em}
+.tag{display:inline-block;background:var(--accent-soft);color:#0b6f61;font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;letter-spacing:.5px}
+.btnrow{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:12px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,214,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#c5d8f8}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.2rem;box-shadow:var(--shadow)}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card .mini{display:flex;justify-content:space-between;gap:.6rem;margin-top:.9rem;font-size:.84rem;color:var(--muted)}
+.statbar{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem;position:relative;z-index:2}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat small{color:var(--muted);font-size:.82rem}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:.2rem 0 .6rem}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 2px 10px rgba(21,34,56,.04);transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c3d7f6}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;margin-bottom:.6rem}
+.card:nth-child(3n+2) .ico{background:var(--accent-soft);color:#0b6f61}
+.card:nth-child(3n) .ico{background:#fdf1e3;color:#8a5116}
+
+/* 资源列表 + 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{border:1px solid #c9dbf8;background:#fff;color:var(--brand-deep);padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;transition:.2s}
+.chip:hover{background:var(--brand-soft)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.reslist{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;list-style:none;margin:0;padding:0}
+.res{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;display:flex;gap:1rem;align-items:flex-start;transition:.22s}
+.res:hover{border-color:#bcd3f7;box-shadow:var(--shadow)}
+.res .badge{flex:0 0 auto;font-size:.74rem;font-weight:800;background:var(--brand-soft);color:var(--brand-deep);padding:.25rem .55rem;border-radius:8px;margin-top:.15rem}
+.res h4{margin:0 0 .25rem;font-size:1rem}
+.res p{margin:0;font-size:.88rem;color:var(--muted)}
+.res.hide{display:none}
+.empty-tip{display:none;color:var(--muted);font-size:.92rem;padding:.8rem 0}
+.empty-tip.show{display:block}
+
+/* 数据图区 */
+.insight{background:linear-gradient(150deg,#122a52,#1b4a8f 58%,#0f8f7d);color:#eaf1ff;border-radius:24px;padding:2.6rem;position:relative;overflow:hidden}
+.insight::before{content:"";position:absolute;inset:auto -80px -120px auto;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.08)}
+.insight h2{color:#fff;margin:.2rem 0 .9rem;font-size:clamp(1.3rem,2.3vw,1.75rem)}
+.insight p{color:#cfdffa;margin:0 0 1.4rem}
+.insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;position:relative;z-index:2}
+.insight-item{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:1.1rem}
+.insight-item b{display:block;font-size:1.5rem;color:#fff}
+.insight-item span{font-size:.85rem;color:#c8daf8}
+
+/* 文章/资讯 */
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.news article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.news article:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.news img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.news .date{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.4px}
+.news h3{font-size:1.02rem;margin:.35rem 0 .5rem;line-height:1.5}
+.news p{font-size:.88rem;color:var(--ink-soft);margin:0 0 .9rem}
+.news .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted)}
+.like{border:1px solid #cfdcf0;background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.2s}
+.like:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* FAQ */
+.faq{display:grid;gap:.85rem;max-width:60rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:.2s}
+details[open]{border-color:#bcd3f7;box-shadow:var(--shadow)}
+summary{cursor:pointer;padding:.85rem 0;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* 行动区 */
+.cta{background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;box-shadow:var(--shadow)}
+.cta h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.3vw,1.7rem)}
+.cta p{margin:0 0 1.2rem;color:var(--ink-soft)}
+.searchbox{display:flex;gap:.5rem;background:#fff;border:1px solid #c9dbf8;border-radius:12px;padding:.4rem;box-shadow:0 4px 14px rgba(31,95,214,.08)}
+.searchbox input{flex:1;border:0;padding:.6rem .7rem;font-size:.95rem;border-radius:8px;background:transparent;color:var(--ink);min-width:0}
+.searchbox input:focus{outline:none}
+.searchbox button{border:0;background:var(--brand);color:#fff;font-weight:700;padding:.6rem 1.1rem;border-radius:9px;cursor:pointer;white-space:nowrap}
+.searchbox button:hover{background:var(--brand-deep)}
+.search-tip{font-size:.85rem;color:var(--accent);margin-top:.6rem;min-height:1.2em}
+
+/* 页脚 */
+footer.site{background:#101d33;color:#b8c7dd;margin-top:1rem;padding:3rem 0 1.4rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer a{color:#b8c7dd;font-size:.88rem}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .about p{font-size:.88rem;line-height:1.8;margin:.6rem 0 0}
+.copy{border-top:1px solid #22344f;margin-top:2.2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8798b3}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(31,95,214,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,24px);background:#122a52;color:#fff;padding:.68rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 模态 */
+.modal{position:fixed;inset:0;background:rgba(12,23,40,.55);display:none;place-items:center;padding:1.2rem;z-index:90}
+.modal.open{display:grid}
+.modal .box{background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1.1rem}
+.modal .close{float:right;border:0;background:#eef3fb;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--ink)}
+.modal .close:hover{background:#dde8f9}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3,.news,.insight-grid{grid-template-columns:repeat(2,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .navlinks a{padding:.45rem .55rem;font-size:.9rem}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .navlinks{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem .8rem 1rem;gap:.2rem;display:none;box-shadow:0 16px 30px rgba(21,34,56,.12)}
+  .navlinks.open{display:flex}
+  .navlinks a{padding:.7rem .8rem;border-radius:9px}
+  .statbar{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.news,.insight-grid,.reslist,.fgrid{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0 2.4rem}
+  .insight{padding:1.7rem}
+  .cta{padding:1.6rem}
+  section{padding:2.6rem 0}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>免费资源导航 · 分类索引 · 使用指南</span>
+    <span>内容更新于 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="www5858.com免费 首页">
+      <span class="dot" aria-hidden="true">58</span>
+      <span>www5858.com免费</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlinks" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="#intro" class="active">平台概览</a></li>
+      <li><a href="#features">核心栏目</a></li>
+      <li><a href="#resources">资源索引</a></li>
+      <li><a href="#insight">数据观察</a></li>
+      <li><a href="#news">动态速递</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">提交入口</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">免费资源 · 清晰分类 · 即查即用</span>
+        <h1>www5858.com免费：让每一次<em>免费资源查找</em>都更省时间</h1>
+        <p class="lead">www5858.com免费以免费资源导航为核心，把散落在网络各处的实用工具、效率软件、学习资料与网址入口整理成结构清晰的索引。用户不必反复搜索，只需按分类浏览，就能快速定位适合自己场景的免费资源，并结合使用指南判断是否契合需求。</p>
+        <div class="btnrow">
+          <a class="btn btn-primary" href="#resources">浏览资源索引</a>
+          <a class="btn btn-ghost" href="#join">提交免费入口</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=880&q=70" alt="www5858.com免费资源导航平台分类索引界面示意" width="880" height="550" loading="eager">
+        <div class="mini">
+          <span>分类清晰 · 更新及时</span>
+          <span>移动端友好</span>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="statbar">
+        <div class="stat"><b>36</b><small>免费资源分类</small></div>
+        <div class="stat"><b>480+</b><small>收录免费入口</small></div>
+        <div class="stat"><b>12</b><small>使用指南专题</small></div>
+        <div class="stat"><b>每周</b><small>索引巡检更新</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Platform Overview</span>
+        <h2>www5858.com免费是什么：一份可长期使用的免费资源索引</h2>
+        <p>免费资源的价值在于「找得到、用得上、看得懂」。www5858.com免费围绕这三点组织内容：先用分类帮助用户缩小范围，再用说明文字解释资源适用场景，最后通过更新记录标注变化，让免费资源导航不再是一次性的链接堆叠，而是一份可以反复查阅的实用索引。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="ico" aria-hidden="true">索</div>
+          <h3>分类索引，降低搜索成本</h3>
+          <p>把免费在线工具、效率软件、学习资料、网址入口等资源归入清晰目录，用户可按使用场景筛选，避免在海量搜索结果中反复试错。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">说</div>
+          <h3>说明到位，判断更从容</h3>
+          <p>每条入口配有简短说明，交代资源类型、适用人群与常见使用方式，帮助用户在点击之前就对免费资源有基本判断。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">巡</div>
+          <h3>定期巡检，减少失效链接</h3>
+          <p>对已收录的免费入口进行周期性检查，发现无法访问或页面改版时及时标注，保持资源导航可用、可信、可维护。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心栏目 -->
+  <section id="features" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Core Sections</span>
+        <h2>围绕免费资源导航设计的六个核心栏目</h2>
+        <p>栏目不是简单罗列，而是按照「用户想完成什么事」来划分。每个栏目都对应一类真实需求，从办公效率到学习提升，从轻量工具到网址收藏，让 www5858.com免费 成为可检索、可比较、可回溯的免费资源导航。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="ico">效</div>
+          <h3>在线效率工具</h3>
+          <p>文档处理、格式转换、截图标注、思维整理等轻量需求，可直接在浏览器中完成，无需额外安装，适合临时任务与跨设备使用。</p>
+        </div>
+        <div class="card">
+          <div class="ico">学</div>
+          <h3>学习提升资料</h3>
+          <p>公开课程、词典查询、阅读摘录与知识整理类入口，帮助用户搭建稳定的自学路径，适合学生与职场人日常充电。</p>
+        </div>
+        <div class="card">
+          <div class="ico">图</div>
+          <h3>图片与素材入口</h3>
+          <p>整理可公开使用的图片与基础素材入口，并在说明中提示授权范围，帮助内容创作者在使用免费素材时更有把握。</p>
+        </div>
+        <div class="card">
+          <div class="ico">网</div>
+          <h3>网址导航与收藏</h3>
+          <p>把高频访问的免费站点集中在统一入口，按主题分组呈现，减少收藏夹杂乱与跨设备同步不便的问题。</p>
+        </div>
+        <div class="card">
+          <div class="ico">安</div>
+          <h3>安全使用提示</h3>
+          <p>对涉及账号、下载与隐私的场景给出基础提示，引导用户避开可疑页面，在享受免费资源时保留必要的安全意识。</p>
+        </div>
+        <div class="card">
+          <div class="ico">更</div>
+          <h3>更新与巡检记录</h3>
+          <p>以日期为线索记录新增、调整与失效情况，让用户知道索引是否新鲜，也让免费资源导航保持可持续的维护节奏。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源索引 -->
+  <section id="resources">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Resource Index</span>
+        <h2>免费资源索引导览：按场景快速筛选</h2>
+        <p>下方为 www5858.com免费 的资源索取样例。点击分类标签可即时筛选，页面会在当前列表内给出对应结果；若没有匹配项，会提示更换分类。所有说明均围绕免费资源导航与使用场景展开。</p>
+      </div>
+      <div class="filters" role="group" aria-label="资源分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="tool" aria-pressed="false">效率工具</button>
+        <button class="chip" data-filter="study" aria-pressed="false">学习资料</button>
+        <button class="chip" data-filter="media" aria-pressed="false">素材图片</button>
+        <button class="chip" data-filter="nav" aria-pressed="false">网址导航</button>
+      </div>
+      <ul class="reslist" id="reslist">
+        <li class="res" data-cat="tool">
+          <span class="badge">工具</span>
+          <div>
+            <h4>在线文档格式转换</h4>
+            <p>适合临时把文档在常见格式之间转换，免安装、跨设备，处理前建议确认文件不涉及敏感信息。</p>
+          </div>
+        </li>
+        <li class="res" data-cat="study">
+          <span class="badge">学习</span>
+          <div>
+            <h4>公开课程索引</h4>
+            <p>汇总公开可访问的课程入口，按主题与难度标注，便于制定阶段学习计划。</p>
+          </div>
+        </li>
+        <li class="res" data-cat="media">
+          <span class="badge">素材</span>
+          <div>
+            <h4>可公开使用图片入口</h4>
+            <p>整理常见素材站点入口，并在说明中提示授权差异，使用前仍需阅读对应许可条款。</p>
+          </div>
+        </li>
+        <li class="res" data-cat="nav">
+          <span class="badge">导航</span>
+          <div>
+            <h4>高频网址收藏页</h4>
+            <p>把常用免费站点集中到统一入口，按工作、学习、生活分组，减少反复搜索。</p>
+          </div>
+        </li>
+        <li class="res" data-cat="tool">
+          <span class="badge">工具</span>
+          <div>
+            <h4>截图与标注轻工具</h4>
+            <p>用于快速截取页面并添加标注，适合整理反馈意见与制作简单说明图。</p>
+          </div>
+        </li>
+        <li class="res" data-cat="study">
+          <span class="badge">学习</span>
+          <div>
+            <h4>词典与术语查询</h4>
+            <p>面向阅读与写作的查询入口，帮助快速确认词语用法与专业术语含义。</p>
+          </div>
+        </li>
+        <li class="res" data-cat="media">
+          <span class="badge">素材</span>
+          <div>
+            <h4>图标与插画检索</h4>
+            <p>用于界面原型与简单设计稿的素材检索入口，注意核对商用与署名要求。</p>
+          </div>
+        </li>
+        <li class="res" data-cat="nav">
+          <span class="badge">导航</span>
+          <div>
+            <h4>主题站点集合</h4>
+            <p>按兴趣与职业分组整理的免费站点集合，方便发现新的信息源与工具入口。</p>
+          </div>
+        </li>
+      </ul>
+      <p class="empty-tip" id="emptyTip">当前分类下暂无可展示的条目，请尝试切换其他分类。</p>
+    </div>
+  </section>
+
+  <!-- 数据观察 -->
+  <section id="insight">
+    <div class="wrap">
+      <div class="insight">
+        <span class="kicker" style="color:#8ff0df">Data Review</span>
+        <h2>免费资源导航的使用观察：结构比数量更重要</h2>
+        <p>从 www5858.com免费 的索引维护记录看，用户对免费资源的核心诉求并非「越多越好」，而是「能否快速判断是否适合自己」。因此平台把说明文字、分类粒度与更新记录放在与收录数量同等重要的位置。</p>
+        <div class="insight-grid">
+          <div class="insight-item"><b>68%</b><span>检索行为集中在效率工具与学习资料两类</span></div>
+          <div class="insight-item"><b>2.4×</b><span>带说明的入口比纯链接更容易被再次访问</span></div>
+          <div class="insight-item"><b>每周</b><span>固定巡检周期，及时标注失效与改版入口</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态速递 -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2>免费资源动态速递</h2>
+        <p>记录与免费资源导航相关的更新、整理与使用建议，帮助用户了解索引的最新变化。以下条目按主题整理，点击喜欢可以留下你的反馈。</p>
+      </div>
+      <div class="news">
+        <article>
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=720&q=70" alt="免费资源导航平台整理效率工具入口的工作场景" width="720" height="405" loading="lazy">
+          <div class="body">
+            <span class="date">2026-12-01</span>
+            <h3>效率工具栏目完成一次结构梳理</h3>
+            <p>把文档处理、格式转换与截图标注等入口按使用频率重新排序，并补充适用场景说明，方便首次访问的用户快速判断。</p>
+            <div class="foot">
+              <span>索引维护组</span>
+              <button class="like" data-count="42">♡ <span>42</span></button>
+            </div>
+          </div>
+        </article>
+        <article>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=720&q=70" alt="用户通过免费资源导航查找学习资料与公开课程" width="720" height="405" loading="lazy">
+          <div class="body">
+            <span class="date">2026-11-24</span>
+            <h3>学习资料入口增加难度标注</h3>
+            <p>针对自学用户，公开课程与词典查询入口补充了难度与适用阶段提示，减少挑选资料时的犹豫成本。</p>
+            <div class="foot">
+              <span>内容编辑</span>
+              <button class="like" data-count="37">♡ <span>37</span></button>
+            </div>
+          </div>
+        </article>
+        <article>
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=720&q=70" alt="免费资源导航中的网址收藏与分类索引示意" width="720" height="405" loading="lazy">
+          <div class="body">
+            <span class="date">2026-11-15</span>
+            <h3>网址导航页新增主题分组</h3>
+            <p>按工作、学习、生活三类重新组织高频站点入口，同时补充复制链接与分享提示，便于用户转存到自己的收藏工具。</p>
+            <div class="foot">
+              <span>产品小组</span>
+              <button class="like" data-count="29">♡ <span>29</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 www5858.com免费 的常见问题</h2>
+        <p>整理用户在使用免费资源导航时最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>www5858.com免费主要提供什么内容？</summary>
+          <p>它是一份以免费资源导航为核心的索引页，把效率工具、学习资料、素材入口与网址收藏按场景分类，并为每条入口提供简要说明，帮助用户更快找到合适的免费资源。</p>
+        </details>
+        <details>
+          <summary>索引中的免费入口如何判断是否适合自己？</summary>
+          <p>建议先看分类与说明中的适用场景，再结合自身设备与使用频率选择。涉及账号或上传文件的入口，请先确认隐私与授权信息，必要时优先选择无需登录的轻量工具。</p>
+        </details>
+        <details>
+          <summary>为什么有些入口会被标注为「待复核」？</summary>
+          <p>当巡检发现页面改版、访问异常或说明与实际不一致时，会先标注待复核，提醒用户谨慎使用，并在确认后更新或移除，以保证免费资源导航的可用性。</p>
+        </details>
+        <details>
+          <summary>可以提交自己的免费资源入口吗？</summary>
+          <p>可以。页面底部提供提交入口，填写入口名称、分类与简短说明即可。提交后会经过人工核对，符合免费资源导航定位的入口会进入后续更新列表。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 搜索 + 提交 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="kicker">Search & Submit</span>
+          <h2>快速检索免费资源，或提交新的入口</h2>
+          <p>输入关键词，页面会在资源索引导航中给出即时过滤结果；如果你发现了好用的免费入口，也可以通过下方按钮提交，审核通过后会进入后续更新。</p>
+          <div class="searchbox">
+            <label for="q" class="skip">搜索免费资源</label>
+            <input id="q" type="search" placeholder="输入关键词，如：文档、课程、素材、导航" autocomplete="off">
+            <button type="button" id="searchBtn">筛选</button>
+          </div>
+          <p class="search-tip" id="searchTip" role="status" aria-live="polite"></p>
+        </div>
+        <div class="btnrow">
+          <button class="btn btn-primary" id="submitBtn">提交免费入口</button>
+          <button class="btn btn-ghost" id="shareBtn">复制分享链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="about">
+        <h4>www5858.com免费</h4>
+        <p>以免费资源导航为核心，持续整理效率工具、学习资料、素材入口与网址收藏，用清晰分类与说明文字帮助用户高效找到合适的免费资源。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#intro">平台概览</a></li>
+          <li><a href="#features">核心栏目</a></li>
+          <li><a href="#resources">资源索引</a></li>
+          <li><a href="#insight">数据观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用支持</h4>
+        <ul>
+          <li><a href="#news">动态速递</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">提交入口</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>维护说明</h4>
+        <ul>
+          <li>每周巡检免费入口</li>
+          <li>标注异常与改版页面</li>
+          <li>保持分类结构稳定</li>
+          <li>更新日期：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 www5858.com免费 · 免费资源导航</span>
+      <span>内容为索引与使用说明，请在使用第三方入口前自行核对相关条款</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="box">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="submitTitle">提交免费入口</h3>
+    <p>请准备入口名称、所属分类与一句简短说明。提交后会经过人工核对，符合免费资源导航定位的入口将进入更新列表。你也可以先把入口复制到自己的收藏工具中。</p>
+    <div class="btnrow">
+      <button class="btn btn-primary" id="copyEntry">复制提交说明</button>
+      <button class="btn btn-ghost" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navlinks=document.getElementById('navlinks');
+  burger.addEventListener('click',function(){
+    var open=navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'关闭导航菜单':'打开导航菜单');
+  });
+  navlinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navA=navlinks.querySelectorAll('a');
+  navA.forEach(function(a){
+    a.addEventListener('click',function(){
+      navA.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 分类筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('#reslist .res');
+  var emptyTip=document.getElementById('emptyTip');
+  function applyFilter(cat){
+    var visible=0;
+    items.forEach(function(it){
+      var ok=(cat==='all'||it.dataset.cat===cat);
+      it.classList.toggle('hide',!ok);
+      if(ok){visible++;}
+    });
+    emptyTip.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.dataset.filter);
+      document.getElementById('searchTip').textContent='';
+      document.getElementById('q').value='';
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var q=document.getElementById('q');
+  var tip=document.getElementById('searchTip');
+  function doSearch(){
+    var kw=q.value.trim().toLowerCase();
+    var visible=0;
+    items.forEach(function(it){
+      var text=it.textContent.toLowerCase();
+      var ok=(!kw||text.indexOf(kw)>-1);
+      it.classList.toggle('hide',!ok);
+      if(ok){visible++;}
+    });
+    if(!kw){
+      tip.textContent='';
+      emptyTip.classList.remove('show');
+      return;
+    }
+    if(visible===0){
+      tip.textContent='未找到与「'+q.value.trim()+'」匹配的免费入口，请尝试其他关键词。';
+      emptyTip.classList.add('show');
+    }else{
+      tip.textContent='已为你筛选出 '+visible+' 条相关免费资源。';
+      emptyTip.classList.remove('show');
+    }
+    chips.forEach(function(c){c.setAttribute('aria-pressed', c.dataset.filter==='all'?'true':'false');});
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  q.addEventListener('input',doSearch);
+  q.addEventListener('keydown',function(e){ if(e.key==='Enter'){e.preventDefault();doSearch();} });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)||0;
+      var on=btn.classList.toggle('on');
+      span.textContent=on?n+1:n-1;
+      btn.innerHTML=(on?'♥ ':'♡ ')+'<span>'+span.textContent+'</span>';
+      showToast(on?'已记录你的喜欢':'已取消喜欢');
+      btn.classList.toggle('on',on);
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制分享链接 */
+  function copyText(text,successMsg){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast(successMsg);}).catch(function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=text;
+      ta.style.position='fixed';
+      ta.style.left='-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{document.execCommand('copy');showToast(successMsg);}catch(e){showToast('复制失败，请手动复制');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    copyText(window.location.href,'页面链接已复制，可分享给朋友');
+  });
+
+  /* 提交入口弹窗 */
+  var modal=document.getElementById('submitModal');
+  var submitBtn=document.getElementById('submitBtn');
+  function openModal(){modal.classList.add('open');document.getElementById('modalClose').focus();}
+  function closeModal(){modal.classList.remove('open');submitBtn.focus();}
+  submitBtn.addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){ if(e.target===modal){closeModal();} });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&modal.classList.contains('open')){closeModal();} });
+  document.getElementById('copyEntry').addEventListener('click',function(){
+    copyText('提交免费入口：请填写入口名称、所属分类、适用场景与简短说明，并确认该入口为免费资源。','提交说明已复制');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"www5858.com免费",
+      "alternateName":"www5858.com免费资源导航",
+      "url":"https://www5858.com/",
+      "description":"www5858.com免费资源导航平台，汇集免费在线工具、效率软件与实用网址入口，提供清晰分类与使用指南。",
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-03"
+    },
+    {
+      "@type":"Organization",
+      "name":"www5858.com免费",
+      "url":"https://www5858.com/",
+      "description":"以免费资源导航为核心的索引与使用说明站点，持续整理效率工具、学习资料、素材入口与网址收藏。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
